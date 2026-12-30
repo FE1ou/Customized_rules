@@ -1,18 +1,11 @@
 payload:
-  # 香港顶级域名（.hk 和 .香港）
   - DOMAIN-SUFFIX,hk
   - DOMAIN-SUFFIX,xn--j6w193g
-
-  # 新闻与社区
   - DOMAIN-SUFFIX,hk01.com
   - DOMAIN-SUFFIX,lihkg.com
   - DOMAIN-SUFFIX,news.tvb.com
-
-  # 本地影音与直播
   - DOMAIN-SUFFIX,mytvsuper.com
   - DOMAIN-SUFFIX,now.com
   - DOMAIN-SUFFIX,viu.tv
-
-  # 购物与出行
   - DOMAIN-SUFFIX,hktvmall.com
   - DOMAIN-SUFFIX,hongkongairport.com
