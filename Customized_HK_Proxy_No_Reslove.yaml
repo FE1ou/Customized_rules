@@ -9,3 +9,7 @@ payload:
   - DOMAIN-SUFFIX,viu.tv
   - DOMAIN-SUFFIX,hktvmall.com
   - DOMAIN-SUFFIX,hongkongairport.com
+  - DOMAIN-SUFFIX,bochk.com
+  - DOMAIN,sc.com
+  - DOMAIN,www.sc.com
+  - DOMAIN,retail.sc.com
